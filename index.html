@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erich Ehrenberger – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Kopfbereich: Kurzvorstellung & direkte Links für Bewerbungen -->
+  <header class="container header">
+    <span class="greeting">Hallo, ich heiße</span>
+    <h1>Erich Ehrenberger</h1>
+    <p class="subtitle">Visual Computing Student · Game &amp; Systems Programming (Unity / C# / Java)</p>
+    <p class="intro">
+      Ich studiere zurzeit Visual Computing an der Hochschule Coburg mit Schwerpunkt auf Game Development,
+      Systemprogrammierung und interaktiver Softwareentwicklung. Hier findest du eine Auswahl meiner
+      Hochschulprojekte und Game-Jam-Beiträge.
+    </p>
+    <div class="links">
+      <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+      <a href="assets/Lebenslauf.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Lebenslauf (PDF)</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 
+         hochschulprojekte
+         Aufbau Screenshot links + rechts  Stack + Beschreibung
+         TODO: Github-Links direkt auf repos zeigen lassen wenn Projekte hochgeladen sind
+     -->
+
+    <section>
+      <h2><span class="accent-bar"></span>Hochschulprojekte</h2>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/projekt1.png" alt="Screenshot BodyColor">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">XR</span>
+            <span class="status">In Entwicklung</span>
+          </div>
+          <h3>BodyColor</h3>
+          <p>
+            Implementierung der Körpermessung und Avatargenerierung aus „The Virtual Caliper“ in Unity
+            kombiniert mit einer XR-Umgebung.Patientinnen und Patienten sollen in der lage sein ihren eigenen Avatar zu bemalen
+            , um Emotionen visuell auszudrücken. Neben einem statischen Modell und einem gespiegelten
+            Echtzeit-Avatar bietet ein separates Desktop-Interface der Therapieleitung die Möglichkeit,
+            Avatare zu wechseln, Screenshots aufzunehmen und die bemalten 3D-Modelle inklusive Metadaten zu exportieren. Während ein Kommilitone für die messung und 
+            den Avatar Export zustöndig war habe ich die restliche implementierung übernommen.
+          </p>
+          <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener" class="card-link">Code auf GitHub →</a>
+        </div>
+      </article>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/projekt2.png" alt="Screenshot Kingdom Cards">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">Game Dev</span>
+            <span class="status">In Entwicklung</span>
+          </div>
+          <h3>Kingdom Cards</h3>
+          <p>
+            Planung und Entwicklung eines rundenbasierten Karten-Roguelike-City-Builders im Zweierteam.
+            Während meine Kommilitonin die 3D- und 2D-Grafiken gestaltet, war ich für die 
+            Programmierung und Umsetzung in Unity verantwortlich.
+          </p>
+          <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener" class="card-link">Code auf GitHub →</a>
+        </div>
+      </article>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/Projekt3.png" alt="Screenshot Projekt Sandkorn">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">Bildverarbeitung</span>
+          </div>
+          <h3>Projekt Sandkorn</h3>
+          <p>
+            Interaktive Installation auf Basis eines Live-Webcam-Streams in Unity. Durch Bewegungserkennung
+            im Kamerabild werden virtuelle Sandkörner in Echtzeit physikalisch beeinflusst und verschoben.
+            Entwickelt als spielerisches Kunstprojekt, das Vorbeigehende neugierig macht und direkt zum Ausprobieren einlädt.
+          </p>
+          <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener" class="card-link">Code auf GitHub →</a>
+        </div>
+      </article>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/Projekt4.png" alt="Screenshot Evaluierung und Benutzerschnittstellen">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Unity XR</span>
+            <span class="tag">C#</span>
+            <span class="tag">UX / Studie</span>
+            <span class="status">In Entwicklung</span>
+          </div>
+          <h3>Evaluierung &amp; Benutzerschnittstellen</h3>
+          <p>
+            Nachbau und empirische Evaluation einer VR-Entspannungsstudie (angelehnt an Pardini et al., 2022)
+            im Dreierteam. Mein Schwerpunkt lag auf dem Aufbau der interaktiven Unity-Welt inklusive
+            Benutzeroberfläche sowie der Konzeption der begleitenden Fragebögen für die Nutzerauswertung.
+          </p>
+          <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener" class="card-link">Code auf GitHub →</a>
+        </div>
+      </article>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/Projekt5.png" alt="Screenshot Coburg Visualisiert">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">ParaView</span>
+            <span class="tag">3D-Visualisierung</span>
+            <span class="status">In Entwicklung</span>
+          </div>
+          <h3>Coburg Visualisiert!</h3>
+          <p>
+            Dreidimensionale Erfassung eines Stadtbereichs von Coburg und Integration in eine interaktive
+            Unity-Anwendung im Dreierteam. Die 3D-Stadtstruktur wurde über 3D-City Gen hinzugefügt, Strömungssimulationen 
+            wurden über ParaView eingebunden während die Luftqualität über vor-Ort Messungen erfasst und verarbeitet wurde. 
+            Die Steuerung zum Ein- und Ausblenden der Simulationsdaten wurde über eine intuitive Steuerung und UI versehen.
+          </p>
+          <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener" class="card-link">Code auf GitHub →</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!--
+        GAME JAMS
+    -->
+    <section>
+      <h2><span class="accent-bar"></span>Game Jams</h2>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/gamejam1.png" alt="Screenshot tttoys">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">Teamprojekt</span>
+            <span class="tag">48h Game Jam</span>
+          </div>
+          <h3>tttoys (Timmy’s Terrible Toys)</h3>
+          <p>
+            In 48 Stunden entstandenes Minispiel innerhalb der Spielesammlung „Timmy’s Terrible Toys“.
+            Ich habe ein eigenständiges Jump and Run-Level konzipiert, das Game Design ausgearbeitet und
+            das Minigame nahtlos in das Gesamtprojekt des Teams integriert. Eine Freundin hat mir mit eigens angefertigten Zeichnungen bei der Grafik geholfen.
+          </p>
+          <a href="https://ram0.itch.io/tttoys" target="_blank" rel="noopener" class="card-link">Auf itch.io spielen →</a>
+        </div>
+      </article>
+
+      <article class="projekt-zeile">
+        <div class="projekt-media">
+          <img src="assets/gamejam2.png" alt="Screenshot RePirate">
+        </div>
+        <div class="projekt-text">
+          <div class="meta-row">
+            <span class="tag">Godot</span>
+            <span class="tag">Teamprojekt</span>
+            <span class="tag">48h Game Jam</span>
+          </div>
+          <h3>RePirate</h3>
+          <p>
+            Zeitschleifen Spiel nach dem „Täglich grüßt das Murmeltier“-Prinzip. Durch das geschickte Zuweisen
+            von Aufgaben an die Piraten-Crew lassen sich verschiedene Handlungsstränge und Enden freischalten.
+            Gemeinsam im Dreierteam umgesetzt, ein spannendes Experiment mit verzweigter Event-Logik unter
+            Jam-Zeitdruck. Unglücklicherweise haben wir es nicht geschafft einen funktionierenden Prototypen hochzuladen.
+          </p>
+          <a href="https://ram0.itch.io/repirate" target="_blank" rel="noopener" class="card-link">Auf itch.io ansehen →</a>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- Fußzeile -->
+  <footer class="container footer">
+    <span>2026 Erich Ehrenberger</span>
+    <div class="footer-links">
+      <a href="https://github.com/ShootingStarErich" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:ehrenbergererichjoachim@gmail.com">Kontakt</a>
+    </div>
+  </footer>
+
+</body>
+</html>

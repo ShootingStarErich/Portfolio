@@ -1,0 +1,286 @@
+/* 
+   BASIS & FARBSCHEMA
+   Zentrale Variablen, damit Akzentfarben und Transparenzen schnell angepasst
+   werden können, ohne überall im File suchen zu müssen.
+    */
+:root {
+  --bg-overlay: rgba(11, 15, 22, 0.78);
+  --card-bg: rgba(18, 23, 32, 0.88);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --lime: #a6ff00;
+  --cyan: #38bdf8;
+  --text: #f0f4f8;
+  --text-muted: #9aa5b4;
+}
+
+/* Verhindert, dass Padding die Elementbreiten sprengt */
+* {
+  box-sizing: border-box;
+}
+
+/* Hintergrundbild fixiert + dunkles Overlay, damit weißer Text lesbar bleibt */
+body {
+  background-color: #0b0f16;
+  background-image:
+    linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+    url("assets/hintergrund.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+}
+
+/* Haupt-Wrapper begrenzt die Lesebreite auf großen Monitoren */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+
+/*
+   HEADER & INTRO
+ */
+.header {
+  margin-top: 2.5rem;
+  padding: 2.5rem 2.2rem;
+  background: linear-gradient(135deg, rgba(22, 29, 40, 0.94) 0%, rgba(16, 22, 30, 0.92) 100%);
+  border: 1px solid rgba(166, 255, 0, 0.45);
+  border-left: 5px solid var(--lime);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.greeting {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.95rem;
+  color: var(--lime);
+  margin-bottom: 0.25rem;
+}
+
+/* Skaliert die Überschrift flüssig zwischen Handy und Desktop */
+h1 {
+  margin: 0 0 0.35rem 0;
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--cyan);
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin: 0 0 1rem 0;
+}
+
+.intro {
+  color: var(--text-muted);
+  max-width: 720px;
+  margin: 0;
+}
+
+/* Buttons */
+.links {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--lime);
+  color: #0b0f16;
+  box-shadow: 0 4px 14px rgba(166, 255, 0, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: #b8ff33;
+}
+
+.btn-secondary {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.btn-secondary:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+
+/*
+   Projekt Karten alles zur Visuellen aufbereitung der Hauptatraktionen (Hochschulprojekte & Game Jams)
+
+*/
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 2.5rem 0 1.4rem 0;
+  font-size: 1.55rem;
+  letter-spacing: -0.01em;
+}
+
+.accent-bar {
+  display: inline-block;
+  width: 6px;
+  height: 1.4rem;
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--lime), var(--cyan));
+}
+
+/* 2-Spalten-Layout links Medie rechts Beschreibung */
+.projekt-zeile {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1.75rem;
+  padding: 1.6rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projekt-zeile:hover {
+  transform: translateY(-4px);
+  border-color: rgba(166, 255, 0, 0.5);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 18px rgba(166, 255, 0, 0.08);
+}
+
+.projekt-media {
+  flex: 1;
+}
+
+/* Bilder in 16 zu 9 format zwingen*/
+.projekt-media img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: #000;
+  display: block;
+}
+
+.projekt-text {
+  flex: 1.15;
+}
+
+/* Tech Stack & Status Badges */
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.7rem;
+}
+
+.tag {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  background-color: rgba(56, 189, 248, 0.12);
+  color: var(--cyan);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.status {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  background-color: rgba(166, 255, 0, 0.12);
+  color: var(--lime);
+  border: 1px solid rgba(166, 255, 0, 0.3);
+}
+
+h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.35rem;
+}
+
+.projekt-text p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+  margin: 0 0 1.1rem 0;
+}
+
+.card-link {
+  display: inline-block;
+  color: var(--lime);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.card-link:hover {
+  color: #c8ff66;
+  transform: translateX(3px);
+}
+
+
+/*
+   footer mit anpassungen 
+  */
+.footer {
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+  padding: 1.4rem 2rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.4rem;
+}
+
+.footer-links a {
+  color: var(--cyan);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Stapelt Bild und Text auf schmalen Bildschirmen untereinander */
+@media (max-width: 720px) {
+  .projekt-zeile {
+    flex-direction: column;
+  }
+}
