@@ -305,7 +305,6 @@ h3 {
   text-decoration: underline;
 }
 
-/* Stapelt Bild und Text auf schmalen Bildschirmen untereinander */
 @media (max-width: 720px) {
   .header {
     flex-direction: column-reverse;
@@ -316,12 +315,22 @@ h3 {
     justify-content: center;
   }
 
-.projekt-media {
-  flex: 1;
-  min-width: 0;
+  .header-avatar img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .projekt-zeile {
+    flex-direction: column;
+  }
 }
 
-/* Bilder & Videos in 16:9-Format zwingen */
+.projekt-media {
+  flex: 1;
+  min-width: 0; 
+}
+
+
 .projekt-media img,
 .projekt-media video {
   width: 100%;
