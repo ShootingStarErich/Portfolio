@@ -316,11 +316,22 @@ h3 {
     justify-content: center;
   }
 
-  .header-avatar img {
-    width: 140px;
-    height: 140px;
-  }
+.projekt-media {
+  flex: 1;
+  min-width: 0;
+}
 
+/* Bilder & Videos in 16:9-Format zwingen */
+.projekt-media img,
+.projekt-media video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: #000;
+  display: block;
+}
   .projekt-zeile {
     flex: 0 0 90%;
     flex-direction: column;
